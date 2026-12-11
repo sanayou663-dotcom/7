@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link
+  rel="stylesheet"
+  href="./node_modules/swiper/swiper-bundle.min.css"
+/>
+
+<link rel="stylesheet" href="./src/css/main.css">
+<link rel="stylesheet" href="./src/css/slider.css">
+    <title>project2-7</title>
+  </head>
+  <body>
+   <!--Create Website Header-->
+   <div class="wrapper">
+    <!--Create Website  menu Header-->
+    <div class="menu">
+      <!--Creat nave-->
+      <nav>
+        <div><a href="#">home</a></div>
+        <div><a href="#">About</a></div>
+        <div><a href="#">Contact</a></div>
+        <div><a href="#">Gallery</a></div>
+      </nav>
+    </div>
+   </div>
+ <!-- Swiper -->
+    <div class="swiper mySwiper">
+
+        <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+                <img src="./src/image/Screenshot_20261003_162241_ChatGPT.jpg" alt="Image 1">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="./src/image/Screenshot_20261003_162248_ChatGPT.jpg" alt="Image 2">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="./src/image/Screenshot_20261003_162405_ChatGPT.jpg" alt="Image 3">
+            </div>
+
+            <div class="swiper-slide">
+                <img src="./src/image/Screenshot_20261003_162409_ChatGPT.jpg" alt="Image 4">
+            </div>
+
+        
+        </div>
+<div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-pagination"></div>
+
+    </div>
+
+    <!-- Swiper JS -->
+<script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+
+   <script>
+
+const swiper = new Swiper('.mySwiper', {
+    slidesPerView: 1,
+    spaceBetween: 10,
+    loop: true,
+
+    navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+    },
+
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+});
+
+</script>
+</body>
+</html>
