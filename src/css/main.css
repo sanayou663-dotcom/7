@@ -26,7 +26,7 @@ body{
     position: absolute;
     top: 60px;
     left: calc(50% - 100px /2);
-   
+    color: #EBAAB9;
 }
 .card.animation{
     width: 500px;
@@ -37,6 +37,83 @@ body{
     top: calc(50% - 500px /2);
     left: calc(50% - 500px /2);
     
+}
+.products {
+    display: none;
+    width: 200px;
+    height: 300px;
+    margin: 50px auto;
+    position: absolute;
+    top: 90px;
+    left: 150px;
+    perspective: 800px;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: 300ms;
+    transform-style: preserve-3d;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+&:hover .image {
+    transform: rotateY(180deg);
+}
+
+.cover {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #EBAAB9;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    color: #fff5f7;
+    margin-bottom: 10px;
+}
+
+p {
+    width: 100%;
+    text-align: center;
+    direction: rtl;
+    line-height: 25px;
+    box-orient: vertical;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    display: -webkit-box;
+    overflow: hidden;
+    color: #41111b;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    width: fit-content;
+    padding: 10px;
+    margin: 10px auto;
+    color: #476F9D;
+    background-color: #B5D8F5;
+    line-height: 35px;
+    border-radius: 12px;
 }
 .card-1,
 .card-2,
@@ -50,11 +127,12 @@ body{
     display: none;
     width: 50px;
     height: 51px;
-    background-color: hsl(348, 100%, 50%);
+    background-color: #476F9D;
     text-align: center;
     color: #fff5f7;
     margin: 10px;
     box-shadow: 0 0 25px #2b2b2b2b;
+    border-radius: 5px;
 }
 .card-1 { 
     top: 0px;
@@ -88,6 +166,7 @@ body{
     top: 250px;
      left: 0px;
  }
+ .card.animation .products,
 .card.animation .card-1,
 .card.animation .card-2,
 .card.animation .card-3,
@@ -97,40 +176,76 @@ body{
 .card.animation .card-7,
 .card.animation .card-8 {
     display: block;
-    animation-name: animate;
+
+}
+.card.animation .card-1 {
+        animation-name: animate;
     animation-duration: 1s;
     animation-iteration-count: 1;
     animation-timing-function: linear;
     animation-fill-mode: forwards;
-}
-.card.animation .card-1 {
     animation-delay: 0s;
 }
 
 .card.animation .card-2 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 1s;
 }
 
 .card.animation .card-3 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 2s;
 }
 
 .card.animation .card-4 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 3s;
 }
 
 .card.animation .card-5 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 4s;
 }
 
 .card.animation .card-6 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 5s;
 }
 
 .card.animation .card-7 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 6s;
 }
 
 .card.animation .card-8 {
+        animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
     animation-delay: 7s;
 }
