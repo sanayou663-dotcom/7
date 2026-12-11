@@ -6,7 +6,8 @@ body{
     width: 100vh;
     background-color: #F8DDE3;
 }
-.card{
+.btn
+.card.animation{
     width: 500px;
     height: 600px;
     background-color: #fff5f7;
@@ -15,4 +16,24 @@ body{
     top: calc(50% - 500px /2);
     left: calc(50% - 500px /2);
 }
-.card-1 , .card-2 , 
+.card-1,
+.card-2,
+.card-3,
+.card-4,
+.card-5,
+.card-6,
+.card-7,
+.card-8 {
+    display: none;
+}
+
+.card.animation .card-1,
+.card.animation .card-2,
+.card.animation .card-3,
+.card.animation .card-4,
+.card.animation .card-5,
+.card.animation .card-6,
+.card.animation .card-7,
+.card.animation .card-8 {
+    display: block;
+}
