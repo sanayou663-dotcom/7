@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 100vh;
+    background-color: #F8DDE3;
+}
+.card{
+    width: 500px;
+    height: 600px;
+    background-color: #fff5f7;
+    gap: 10px;
+    position: absolute;
+    top: calc(50% - 500px /2);
+    left: calc(50% - 500px /2);
+}
